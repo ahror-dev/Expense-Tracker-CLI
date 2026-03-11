@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "date": "2026-03-11T17:51:42.1025768+05:00",
+    "description": "for luch",
+    "amount": 4
+  },
+  {
+    "id": 2,
+    "date": "2026-03-11T17:53:34.8269717+05:00",
+    "description": "Dinner",
+    "amount": 15
+  }
+]
